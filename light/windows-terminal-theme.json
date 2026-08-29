@@ -1,0 +1,15 @@
+{
+  "name": "GitHub Light",
+  "tab": {
+    "background": "#FFFFFFFF",
+    "showCloseButton": "always",
+    "unfocusedBackground": null
+  },
+  "tabRow": {
+    "background": "#F6F8FAFF",
+    "unfocusedBackground": "#EAEEF2FF"
+  },
+  "window": {
+    "applicationTheme": "light"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GitHub Dark",
+  "tab": {
+    "background": "#0D1117FF",
+    "showCloseButton": "always",
+    "unfocusedBackground": null
+  },
+  "tabRow": {
+    "background": "#161B22FF",
+    "unfocusedBackground": "#010409FF"
+  },
+  "window": {
+    "applicationTheme": "dark"
+  }
+}

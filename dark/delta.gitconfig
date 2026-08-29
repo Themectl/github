@@ -1,0 +1,23 @@
+# Delta theme for themectl — github/dark
+# Only theme-specific styling lives here; layout flags (side-by-side,
+# navigate, line-numbers, features) stay in the global [delta] block.
+[delta]
+    dark = true
+    syntax-theme = Visual Studio Dark+
+
+    minus-style                   = syntax "#3d1c1f"
+    minus-emph-style              = syntax "#5a2226"
+    plus-style                    = syntax "#12261a"
+    plus-emph-style               = syntax "#1a3324"
+
+    line-numbers-minus-style      = "#f85149"
+    line-numbers-plus-style       = "#3fb950"
+    line-numbers-zero-style       = "#6e7681"
+    line-numbers-left-style       = "#6e7681"
+    line-numbers-right-style      = "#6e7681"
+
+    file-style                    = "#e6edf3"
+    hunk-header-style             = file line-number syntax
+    hunk-header-decoration-style  = "#58a6ff" box ul
+    hunk-header-line-number-style = "#58a6ff"
+    commit-decoration-style       = bold box ul "#58a6ff"

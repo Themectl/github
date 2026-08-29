@@ -1,0 +1,23 @@
+# Delta theme for themectl — github/dark-dimmed
+# Only theme-specific styling lives here; layout flags (side-by-side,
+# navigate, line-numbers, features) stay in the global [delta] block.
+[delta]
+    dark = true
+    syntax-theme = TwoDark
+
+    minus-style                   = syntax "#442b2d"
+    minus-emph-style              = syntax "#5d3033"
+    plus-style                    = syntax "#253a2b"
+    plus-emph-style               = syntax "#2f4c37"
+
+    line-numbers-minus-style      = "#f47067"
+    line-numbers-plus-style       = "#6bc46d"
+    line-numbers-zero-style       = "#636e7b"
+    line-numbers-left-style       = "#636e7b"
+    line-numbers-right-style      = "#636e7b"
+
+    file-style                    = "#adbac7"
+    hunk-header-style             = file line-number syntax
+    hunk-header-decoration-style  = "#539bf5" box ul
+    hunk-header-line-number-style = "#539bf5"
+    commit-decoration-style       = bold box ul "#539bf5"
