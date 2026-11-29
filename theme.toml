@@ -6,6 +6,9 @@ appearance = "dark"
 [defaults.zed]
 source = "https://raw.githubusercontent.com/PyaeSoneAungRgn/github-zed-theme/v0.1.8/themes/github_theme.json"
 
+[defaults.yazi]
+source = "yazi-flavor.toml"
+
 [defaults.vscode]
 extensions = ["GitHub.github-vscode-theme"]
 
