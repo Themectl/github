@@ -21,6 +21,29 @@ zed = { theme = "GitHub Dark" }
 vscode = { theme = "GitHub Dark Default" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/GitHub%20Dark%20Default.json" }
 
+[variants.dark.palette]
+background = "#0d1117"
+foreground = "#e6edf3"
+accent = "#58a6ff"
+cursor = "#2f81f7"
+selection = "#e6edf3"
+black = "#484f58"
+red = "#ff7b72"
+green = "#3fb950"
+yellow = "#d29922"
+blue = "#58a6ff"
+magenta = "#bc8cff"
+cyan = "#39c5cf"
+white = "#b1bac4"
+bright_black = "#6e7681"
+bright_red = "#ffa198"
+bright_green = "#56d364"
+bright_yellow = "#e3b341"
+bright_blue = "#79c0ff"
+bright_magenta = "#d2a8ff"
+bright_cyan = "#56d4dd"
+bright_white = "#ffffff"
+
 [variants.dark-dimmed]
 wallpaper_sources = ["general-dark"]
 ghostty = { theme = "GitHub Dark Dimmed" }
@@ -28,6 +51,29 @@ helix = { theme = "github_dark_dimmed" }
 zed = { theme = "GitHub Dark Dimmed" }
 vscode = { theme = "GitHub Dark Dimmed" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/GitHub%20Dark%20Dimmed.json" }
+
+[variants.dark-dimmed.palette]
+background = "#22272e"
+foreground = "#adbac7"
+accent = "#539bf5"
+cursor = "#539bf5"
+selection = "#adbac7"
+black = "#545d68"
+red = "#f47067"
+green = "#57ab5a"
+yellow = "#c69026"
+blue = "#539bf5"
+magenta = "#b083f0"
+cyan = "#39c5cf"
+white = "#909dab"
+bright_black = "#636e7b"
+bright_red = "#ff938a"
+bright_green = "#6bc46d"
+bright_yellow = "#daaa3f"
+bright_blue = "#6cb6ff"
+bright_magenta = "#dcbdfb"
+bright_cyan = "#56d4dd"
+bright_white = "#cdd9e5"
 
 [variants.light]
 appearance = "light"
@@ -37,3 +83,26 @@ helix = { theme = "github_light" }
 zed = { theme = "GitHub Light", icon_theme = "Light Charmed Icons" }
 vscode = { theme = "GitHub Light Default" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/GitHub%20Light%20Default.json" }
+
+[variants.light.palette]
+background = "#ffffff"
+foreground = "#1f2328"
+accent = "#0969da"
+cursor = "#0969da"
+selection = "#1f2328"
+black = "#24292f"
+red = "#cf222e"
+green = "#116329"
+yellow = "#4d2d00"
+blue = "#0969da"
+magenta = "#8250df"
+cyan = "#1b7c83"
+white = "#6e7781"
+bright_black = "#57606a"
+bright_red = "#a40e26"
+bright_green = "#1a7f37"
+bright_yellow = "#633c01"
+bright_blue = "#218bff"
+bright_magenta = "#a475f9"
+bright_cyan = "#3192aa"
+bright_white = "#8c959f"
