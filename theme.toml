@@ -4,11 +4,7 @@
 appearance = "dark"
 
 [defaults.zed]
-extensions = [
-  "github.com/PyaeSoneAungRgn/github-zed-theme",
-  "github.com/jmesrje/zed-charmed-icons"
-]
-icon_theme = "Base Charmed Icons"
+source = "https://raw.githubusercontent.com/PyaeSoneAungRgn/github-zed-theme/v0.1.8/themes/github_theme.json"
 
 [defaults.vscode]
 extensions = ["GitHub.github-vscode-theme"]
@@ -80,7 +76,7 @@ appearance = "light"
 wallpaper_sources = ["general-light"]
 ghostty = { theme = "GitHub Light Default" }
 helix = { theme = "github_light" }
-zed = { theme = "GitHub Light", icon_theme = "Light Charmed Icons" }
+zed = { theme = "GitHub Light" }
 vscode = { theme = "GitHub Light Default" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/GitHub%20Light%20Default.json" }
 
