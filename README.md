@@ -10,9 +10,9 @@ themectl install https://github.com/themectl/github
 
 | variant | appearance |
 | --- | --- |
-| `github/dark` | dark |
-| `github/dark-dimmed` | dark |
-| `github/light` | light |
+| `github:dark` | dark |
+| `github:dark-dimmed` | dark |
+| `github:light` | light |
 
 ## Integrations
 
