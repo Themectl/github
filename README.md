@@ -1,6 +1,6 @@
 # GitHub
 
-A [themectl](https://github.com/Nico-Mayer/themectl) theme family.
+A [themectl](https://github.com/Nico-Mayer/themectl) theme.
 
 ```bash
 themectl install https://github.com/themectl/github
@@ -18,10 +18,7 @@ themectl install https://github.com/themectl/github
 
 | integration | source |
 | --- | --- |
-| ghostty, helix, vscode | theme name only |
+| ghostty, helix | theme name only |
 | zed | [PyaeSoneAungRgn/github-zed-theme](https://github.com/PyaeSoneAungRgn/github-zed-theme) |
-| eza, yazi, rio | bundled |
+| yazi | bundled |
 | windows-terminal | scheme from [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) |
-
-`delta.gitconfig` is not a themectl integration. It ships here so a git config
-can include `~/.config/themectl/current/delta.gitconfig`.

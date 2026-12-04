@@ -8,14 +8,10 @@ source = "https://raw.githubusercontent.com/PyaeSoneAungRgn/github-zed-theme/v0.
 [yazi]
 source = "yazi-flavor.toml"
 
-[vscode]
-extensions = ["GitHub.github-vscode-theme"]
-
 [variants.dark]
 ghostty = { theme = "GitHub Dark Default" }
 helix = { theme = "github_dark" }
 zed = { theme = "GitHub Dark" }
-vscode = { theme = "GitHub Dark Default" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/GitHub%20Dark%20Default.json" }
 
 [variants.dark.palette]
@@ -45,7 +41,6 @@ bright_white = "#ffffff"
 ghostty = { theme = "GitHub Dark Dimmed" }
 helix = { theme = "github_dark_dimmed" }
 zed = { theme = "GitHub Dark Dimmed" }
-vscode = { theme = "GitHub Dark Dimmed" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/GitHub%20Dark%20Dimmed.json" }
 
 [variants.dark-dimmed.palette]
@@ -76,7 +71,6 @@ appearance = "light"
 ghostty = { theme = "GitHub Light Default" }
 helix = { theme = "github_light" }
 zed = { theme = "GitHub Light" }
-vscode = { theme = "GitHub Light Default" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/GitHub%20Light%20Default.json" }
 
 [variants.light.palette]
