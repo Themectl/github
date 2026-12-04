@@ -25,9 +25,8 @@ themectl install https://github.com/themectl/github
 
 ## Wallpapers
 
-- `wallpaper/dark/`: from the
-  [Slate Dark](https://github.com/demian0311/omarchy-slate-dark-theme) Omarchy
-  theme by demian0311, CC BY 4.0.
+- `wallpaper/dark/`: from [wallhaven](https://wallhaven.cc); the file name holds the ID, see
+  `https://wallhaven.cc/w/<id>`.
 - `wallpaper/light/`: from the
   [macOS Tahoe Light](https://github.com/Assem130/omarchy-macos-tahoe-light-theme)
   Omarchy theme by Assem130, MIT.
